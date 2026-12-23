@@ -1,4 +1,4 @@
-# Olá, eu sou o Cristian da Fonseca Henriques! 👋
+# Olá, eu sou o Cristian Henriques! 👋
 
 Analista de Sistemas (ADS — Estácio) e desenvolvedor Front-End em transição para TI. Atualmente trabalho como Auxiliar de Tráfego na Força Ambiental.
 
